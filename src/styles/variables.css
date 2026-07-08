@@ -1,0 +1,18 @@
+:root {
+  /* Цвета из макета Figma (рабочая страница Integrator) */
+  --color-primary: #70232f;
+  --color-primary-dark: #681d29;
+  --color-text: #333333;
+  --color-text-dark: #2f050f;
+  --color-accent: #d86b79;
+  --color-chip: #f7daab;
+  --color-panel: #efefef;
+  --color-white: #ffffff;
+  --color-placeholder: #bbbbbb;
+
+  --font-main: 'Montserrat', sans-serif;
+  --font-logo: 'Montserrat Alternates', sans-serif;
+
+  --radius-panel: 15px;
+  --radius-card: 5px;
+}
